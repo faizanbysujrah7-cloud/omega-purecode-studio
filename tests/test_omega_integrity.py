@@ -39,3 +39,26 @@ def test_modules_07_10_exist_and_compile():
         p = root / rel
         assert p.exists(), rel
         py_compile.compile(str(p), doraise=True)
+
+def test_world_class_intelligence():
+    root = pathlib.Path(__file__).resolve().parents[1]
+    base = root / "11_WORLD_CLASS_INTELLIGENCE"
+    expected = ["README.md","00_PROJECT_CONTROL/MASTER_INSTRUCTIONS.md","00_PROJECT_CONTROL/PROJECT_MANIFEST.json",
+      "02_INDIVIDUAL_FORENSIC_ANALYSIS/PDF_REPORT_TEMPLATE.md","02_INDIVIDUAL_FORENSIC_ANALYSIS/VIDEO_REPORT_TEMPLATE.md",
+      "02_INDIVIDUAL_FORENSIC_ANALYSIS/AUDIO_REPORT_TEMPLATE.md","03_CROSS_REFERENCE_ANALYSIS/EVIDENCE_MATRIX.csv",
+      "03_CROSS_REFERENCE_ANALYSIS/CONTRADICTION_REGISTER.md","04_NICHE_INTELLIGENCE_BIBLE/ORIGINALITY_RULES.md",
+      "05_VISUAL_PRODUCTION_BIBLE/CINEMATOGRAPHY.md","07_AUDIO_INTELLIGENCE/AUDIO_SYNC_RULES.md",
+      "10_SCENE_AND_SHOT_PLANNING/SCENE_SPEC_TEMPLATE.json","14_QUALITY_CONTROL/QC_FRAMEWORK.md",
+      "tools/asset_manifest.py","tools/evidence_matrix.py","tools/qc_audit.py","tools/phase_gate.py"]
+    for rel in expected:
+        assert (base/rel).exists(), rel
+    for rel in expected:
+        if rel.endswith(".py"): py_compile.compile(str(base/rel), doraise=True)
+        if rel.endswith(".json"): json.loads((base/rel).read_text())
+    assert "DIRECT EVIDENCE" in (base/"README.md").read_text()
+
+
+def test_viral_lab():
+    base=ROOT/'12_VIRAL_CONTENT_AUDIO_LAB'
+    assert (base/'16_AUTOMATION/transcript_analyzer.py').exists()
+    assert (base/'16_AUTOMATION/audio_forensic.py').exists()
