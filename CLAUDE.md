@@ -34,3 +34,8 @@ Gate 1 intake+capability -> Gate 2 316-step/300-target blueprint + 25-doc niche 
 
 ## Modules 07-10
 07 growth/packaging, 08 storyboard/camera, 09 debug/cache, 10 procedural assets. Zero paid API. No perceptual-uniqueness/duplicate bypass.
+
+## 11_WORLD_CLASS_INTELLIGENCE (v8)
+Master system prompt layer: project control manifest, forensic report templates, cross-reference evidence matrix, niche/visual/audio bibles, scene spec, QC framework + defect ledger, Phase 0-10 gated workflow, evidence law (DIRECT EVIDENCE / INFERENCE / UNKNOWN / NOT TESTED). Tools: asset_manifest, evidence_matrix, qc_audit, phase_gate. UNVERIFIED until run; preview APPROVE gate applies.
+
+- `12_VIRAL_CONTENT_AUDIO_LAB/` 20 transcripts + 5 audios, hook/topic/script/SFX/audio QC, no viral guarantee.

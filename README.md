@@ -104,3 +104,8 @@ Added: `45_engines_routing.json`, `02_FORENSIC_ANALYZERS/`, `03_PURECODE_RENDER_
 - `08_STORYBOARD_AND_CAMERA_3D/` storyboard sheet, camera bezier math
 - `09_AUTO_DEBUG_AND_CACHE/` shot checkpoint cache, syntax healer diagnostics
 - `10_PROCEDURAL_ASSET_VAULT/` procedural PBR, room/hand/head guides
+
+## 11_WORLD_CLASS_INTELLIGENCE (v8)
+Master system prompt layer: project control manifest, forensic report templates, cross-reference evidence matrix, niche/visual/audio bibles, scene spec, QC framework + defect ledger, Phase 0-10 gated workflow, evidence law (DIRECT EVIDENCE / INFERENCE / UNKNOWN / NOT TESTED). Tools: asset_manifest, evidence_matrix, qc_audit, phase_gate. UNVERIFIED until run; preview APPROVE gate applies.
+
+- `12_VIRAL_CONTENT_AUDIO_LAB/` 20 transcripts + 5 audios, hook/topic/script/SFX/audio QC, no viral guarantee.
