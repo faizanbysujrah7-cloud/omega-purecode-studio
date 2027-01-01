@@ -20,3 +20,22 @@ def test_no_fake():
 if __name__=="__main__":
  for fn in [test_exact_tree,test_json_and_48,test_detailed,test_py_compile,test_no_fake]:
   fn(); print("PASS",fn.__name__)
+
+def test_modules_07_10_exist_and_compile():
+    import py_compile
+    root = pathlib.Path(__file__).resolve().parents[1]
+    expected = [
+        "07_VIRAL_GROWTH_AND_PACKAGING/01_hook_visual_interrupt_injector.py",
+        "07_VIRAL_GROWTH_AND_PACKAGING/02_thumbnail_and_cover_generator.py",
+        "07_VIRAL_GROWTH_AND_PACKAGING/03_multi_platform_exporter.py",
+        "08_STORYBOARD_AND_CAMERA_3D/storyboard_grid_renderer.py",
+        "08_STORYBOARD_AND_CAMERA_3D/camera_rig_bezier_math.py",
+        "09_AUTO_DEBUG_AND_CACHE/smart_render_checkpoint.py",
+        "09_AUTO_DEBUG_AND_CACHE/auto_code_syntax_healer.py",
+        "10_PROCEDURAL_ASSET_VAULT/procedural_pbr_materials.py",
+        "10_PROCEDURAL_ASSET_VAULT/procedural_3d_rig_library.py",
+    ]
+    for rel in expected:
+        p = root / rel
+        assert p.exists(), rel
+        py_compile.compile(str(p), doraise=True)
