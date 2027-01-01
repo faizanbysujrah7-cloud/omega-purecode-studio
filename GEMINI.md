@@ -31,3 +31,6 @@ Categories: vision X-ray (rea-video, capsule-cinema, PySceneDetect, Ask-Anything
 
 ## Execution
 Gate 1 intake+capability -> Gate 2 316-step/300-target blueprint + 25-doc niche bible -> Gate 3 preview dashboard + 540x960 proxy, STOP for APPROVE -> Gate 4 final render + 20-module QA + repair loop. Score <8 = single-shot repair, re-test, before/after evidence. Never overwrite originals silently. No credentials in repo or chat.
+
+## Modules 07-10
+07 growth/packaging, 08 storyboard/camera, 09 debug/cache, 10 procedural assets. Zero paid API. No perceptual-uniqueness/duplicate bypass.

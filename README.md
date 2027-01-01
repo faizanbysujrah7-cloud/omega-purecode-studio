@@ -94,3 +94,13 @@ python3 -m pytest tests/test_omega_integrity.py -q   # or: python3 tests/test_om
 Group 1 controllers/installers/CI - Group 2 schemas+routing - Group 3 twenty audit modules - Group 4 ten pipeline skills - Group 5 runnable pipeline/render/audio/preview/QA code + tests. Exact numbered tree: 56 items (59 files, because item 6 is two manifests and item 43 is three .gitkeep files).
 ## Honest limits
 Structure and light pipeline are verified by tests. Heavy engines are routed/documented, not bundled or claimed installed. Exact pixel clone of real people/AI art is not promised; style/pacing/template reconstruction is the goal.
+
+
+## v6.0 screenshot-tree compatibility
+Added: `45_engines_routing.json`, `02_FORENSIC_ANALYZERS/`, `03_PURECODE_RENDER_ENGINES/` (4 subfolders), `04_ZERO_API_AUDIO_STUDIO/`. Canonical 48-engine routing and original folders retained.
+
+## Modules 07-10
+- `07_VIRAL_GROWTH_AND_PACKAGING/` pattern interrupts, covers, platform export (own original, clean metadata; no duplicate-bypass dither)
+- `08_STORYBOARD_AND_CAMERA_3D/` storyboard sheet, camera bezier math
+- `09_AUTO_DEBUG_AND_CACHE/` shot checkpoint cache, syntax healer diagnostics
+- `10_PROCEDURAL_ASSET_VAULT/` procedural PBR, room/hand/head guides
