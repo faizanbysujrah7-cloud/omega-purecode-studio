@@ -1,0 +1,15 @@
+{
+  "folder": "vfx_shaders_and_nle",
+  "engines": [
+    "Lygia Shaders",
+    "Postprocessing",
+    "Natron",
+    "MoviePy",
+    "Kdenlive",
+    "Shotcut",
+    "Olive",
+    "FFmpeg"
+  ],
+  "use": "VFX compositing, shaders, NLE assembly, final encode.",
+  "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+}
