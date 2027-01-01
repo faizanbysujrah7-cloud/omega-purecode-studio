@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "omega-purecode-studio"
+version = "5.0.0"
+description = "Local-first pure-code video intelligence and gated production studio"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10"]
+[project.optional-dependencies]
+vision = ["opencv-python-headless", "scenedetect[opencv]", "mediapipe"]
+audio = ["librosa", "faster-whisper"]
+render = ["moviepy", "manim"]
+test = ["pytest"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

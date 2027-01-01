@@ -1,0 +1,13 @@
+{
+  "name": "omega-purecode-studio",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Optional Node engines routed, not bundled.",
+  "scripts": {
+    "check": "node --check 04_ZERO_API_AUDIO/tonejs_material_foley.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {}
+}
