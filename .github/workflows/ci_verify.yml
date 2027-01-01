@@ -1,0 +1,14 @@
+name: ci_verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install Pillow pytest
+      - run: python -m pytest tests/test_omega_integrity.py -q
+      - name: JSON validation
+        run: python -c "import json,pathlib; [json.loads(p.read_text()) for p in pathlib.Path('.').rglob('*.json')]; print('JSON OK')"
+      - run: python -m compileall -q 02_FORENSIC_PIPELINE 03_PURECODE_ENGINES 04_ZERO_API_AUDIO 05_PREVIEW_GATE 06_DAILY_STUDIO_AND_QA tests
