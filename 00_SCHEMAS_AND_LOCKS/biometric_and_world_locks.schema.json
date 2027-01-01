@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Biometric and World Locks",
+  "type": "object",
+  "properties": {
+    "character_locks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "char_lock_id",
+          "evidence"
+        ],
+        "properties": {
+          "char_lock_id": {
+            "type": "string"
+          },
+          "face_mesh_anchors_468": {
+            "type": "array"
+          },
+          "iris_color": {
+            "type": "string"
+          },
+          "catchlight_angle_deg": {
+            "type": "number"
+          },
+          "blink": {
+            "type": "object",
+            "properties": {
+              "close_start_ms": {
+                "type": "number"
+              },
+              "full_close_hold_ms": {
+                "type": "number"
+              }
+            }
+          },
+          "teeth": {
+            "type": "object"
+          },
+          "hand_joints_21_left": {
+            "type": "array"
+          },
+          "hand_joints_21_right": {
+            "type": "array"
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "OBSERVED",
+              "INFERRED",
+              "UNKNOWN",
+              "[UNVERIFIED]"
+            ]
+          }
+        }
+      }
+    },
+    "kinematic_action_chains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stages": {
+            "type": "array",
+            "minItems": 7,
+            "maxItems": 7,
+            "items": {
+              "type": "object",
+              "properties": {
+                "stage": {
+                  "type": "string",
+                  "enum": [
+                    "01_anticipation_initiation",
+                    "02_limb_trajectory",
+                    "03_pre_contact_adjust",
+                    "04_physical_contact",
+                    "05_actuation_manipulation",
+                    "06_follow_through",
+                    "07_settle_idle"
+                  ]
+                },
+                "start_frame": {
+                  "type": "integer"
+                },
+                "end_frame": {
+                  "type": "integer"
+                },
+                "peak_velocity": {
+                  "type": "number"
+                },
+                "easing_curve": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "world_and_lighting_locks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "loc_lock_id": {
+            "type": "string"
+          },
+          "floor_z0": {
+            "const": 0
+          },
+          "lights": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "key",
+                    "fill",
+                    "rim",
+                    "practical"
+                  ]
+                },
+                "kelvin": {
+                  "type": "number",
+                  "minimum": 2800,
+                  "maximum": 6500
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Entity Inventory",
+  "type": "object",
+  "properties": {
+    "video_style_dna": {
+      "type": "object",
+      "properties": {
+        "artistic_direction": {
+          "type": "string"
+        },
+        "medium_type": {
+          "type": "string"
+        },
+        "style_lock_strict": {
+          "const": true
+        }
+      }
+    },
+    "categories_23": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "main_characters",
+          "secondary_characters",
+          "body_parts",
+          "animals",
+          "buildings",
+          "rooms",
+          "architecture",
+          "furniture",
+          "household_objects",
+          "electronics",
+          "vehicles",
+          "roads",
+          "plants",
+          "nature",
+          "sky_atmosphere",
+          "clothing",
+          "tools",
+          "decor",
+          "text_signage",
+          "background",
+          "particles",
+          "moving_objects",
+          "shadows_reflections"
+        ]
+      },
+      "minItems": 23,
+      "maxItems": 23
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "object_id",
+          "category",
+          "evidence"
+        ],
+        "properties": {
+          "object_id": {
+            "type": "string",
+            "pattern": "^OBJ[0-9]{3,}$"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "main_characters",
+              "secondary_characters",
+              "body_parts",
+              "animals",
+              "buildings",
+              "rooms",
+              "architecture",
+              "furniture",
+              "household_objects",
+              "electronics",
+              "vehicles",
+              "roads",
+              "plants",
+              "nature",
+              "sky_atmosphere",
+              "clothing",
+              "tools",
+              "decor",
+              "text_signage",
+              "background",
+              "particles",
+              "moving_objects",
+              "shadows_reflections"
+            ]
+          },
+          "sub_components": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "occlusion": {
+            "type": "string",
+            "enum": [
+              "DIRECTLY_VISIBLE",
+              "PARTIALLY_VISIBLE",
+              "OCCLUDED",
+              "INFERRED",
+              "UNKNOWN"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "OBSERVED",
+              "INFERRED",
+              "UNKNOWN",
+              "[UNVERIFIED]"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

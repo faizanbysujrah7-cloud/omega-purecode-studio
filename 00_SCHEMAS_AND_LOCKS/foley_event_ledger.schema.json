@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Foley Event Ledger",
+  "type": "object",
+  "properties": {
+    "audio_dna_7band": {
+      "type": "object",
+      "properties": {
+        "sub_bass_20_60hz": {
+          "type": "number"
+        },
+        "bass_60_250hz": {
+          "type": "number"
+        },
+        "low_mid_250_500hz": {
+          "type": "number"
+        },
+        "mid_500_2000hz": {
+          "type": "number"
+        },
+        "upper_mid_2000_4000hz": {
+          "type": "number"
+        },
+        "presence_4000_6000hz": {
+          "type": "number"
+        },
+        "air_6000_20000hz": {
+          "type": "number"
+        }
+      }
+    },
+    "demucs_stems": {
+      "type": "object",
+      "properties": {
+        "vocals": {
+          "type": "object"
+        },
+        "drums": {
+          "type": "object"
+        },
+        "bass": {
+          "type": "object"
+        },
+        "other_sfx": {
+          "type": "object"
+        }
+      }
+    },
+    "foley_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "sfx_id",
+          "material_type",
+          "frame_sync_ms"
+        ],
+        "properties": {
+          "sfx_id": {
+            "type": "string",
+            "pattern": "^SFX[0-9]{3,}$"
+          },
+          "material_type": {
+            "type": "string",
+            "enum": [
+              "glass",
+              "metal",
+              "wood",
+              "fabric",
+              "plastic",
+              "ceramic",
+              "paper",
+              "skin",
+              "water"
+            ]
+          },
+          "priority": {
+            "type": "string",
+            "enum": [
+              "ESSENTIAL",
+              "ENHANCING",
+              "OPTIONAL",
+              "UNNECESSARY"
+            ]
+          },
+          "frame_sync_ms": {
+            "type": "number"
+          },
+          "attack_ms": {
+            "type": "number"
+          },
+          "decay_ms": {
+            "type": "number"
+          },
+          "stereo_pan": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          },
+          "intentional_silence": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "broadcast_master_spec": {
+      "type": "object",
+      "properties": {
+        "integrated_lufs": {
+          "const": -14.0
+        },
+        "true_peak_dbtp": {
+          "const": -1.0
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

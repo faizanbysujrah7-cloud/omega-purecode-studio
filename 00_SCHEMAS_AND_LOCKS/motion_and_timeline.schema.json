@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Motion and Timeline",
+  "type": "object",
+  "properties": {
+    "master_timeline": {
+      "type": "object"
+    },
+    "camera_tracks": {
+      "type": "array"
+    },
+    "caption_safe_zones": {
+      "type": "object",
+      "properties": {
+        "y_min_px": {
+          "const": 1220
+        },
+        "y_max_px": {
+          "const": 1480
+        },
+        "right_margin_min_px": {
+          "const": 160
+        },
+        "bottom_margin_min_px": {
+          "const": 440
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

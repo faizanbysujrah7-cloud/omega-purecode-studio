@@ -1,0 +1,444 @@
+{
+  "version": "5.0.0",
+  "policy": "check-first, no blind install, licence verify, simplest compatible engine",
+  "hardware_router": {
+    "gpu_available": "heavy engines allowed after approval",
+    "cpu_headless": "pillow+ffmpeg, remotion/moviepy, threejs fallback"
+  },
+  "engines": [
+    {
+      "id": "rea-video",
+      "source": "JuneYaooo/rea-video",
+      "category": "vision",
+      "use": "shot breakdown blueprint",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "capsule-cinema",
+      "source": "JuneYaooo/capsule-cinema",
+      "category": "vision",
+      "use": "style recipe template",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "pyscenedetect",
+      "source": "Breakthrough/PySceneDetect",
+      "category": "vision",
+      "use": "scene/shot cuts",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "ask-anything",
+      "source": "OpenGVLab/Ask-Anything",
+      "category": "vision",
+      "use": "video QA",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "co-tracker",
+      "source": "facebookresearch/co-tracker",
+      "category": "vision",
+      "use": "pixel/camera trajectory",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "mediapipe",
+      "source": "google-ai-edge/mediapipe",
+      "category": "vision",
+      "use": "face/hand/pose landmarks",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "opencv",
+      "source": "opencv/opencv",
+      "category": "vision",
+      "use": "frames/motion/color",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "paddleocr",
+      "source": "PaddlePaddle/PaddleOCR",
+      "category": "vision",
+      "use": "on-screen text boxes",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "colorthief",
+      "source": "lokesh/color-thief",
+      "category": "vision",
+      "use": "palette extraction",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "blender-mcp",
+      "source": "Blender MCP",
+      "category": "3d",
+      "use": "Blender scene control",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "blender-skills",
+      "source": "Blender Skills",
+      "category": "3d",
+      "use": "Blender agent skills",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "threejs",
+      "source": "mrdoob/three.js",
+      "category": "3d",
+      "use": "WebGL scenes",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "react-three-fiber",
+      "source": "pmndrs/react-three-fiber",
+      "category": "3d",
+      "use": "React 3D",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "babylonjs",
+      "source": "BabylonJS/Babylon.js",
+      "category": "3d",
+      "use": "Web 3D engine",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "playcanvas",
+      "source": "playcanvas/engine",
+      "category": "3d",
+      "use": "Web 3D engine",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "godot",
+      "source": "godotengine/godot",
+      "category": "3d",
+      "use": "game/3D engine",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "rapier",
+      "source": "dimforge/rapier",
+      "category": "physics",
+      "use": "physics simulation",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "theatrejs",
+      "source": "theatre-js/theatre",
+      "category": "motion",
+      "use": "animation editor",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "postprocessing",
+      "source": "pmndrs/postprocessing",
+      "category": "3d",
+      "use": "WebGL effects",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "lygia",
+      "source": "patriciogonzalezvivo/lygia",
+      "category": "3d",
+      "use": "shaders",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "remotion",
+      "source": "remotion-dev/remotion",
+      "category": "2d",
+      "use": "React video render",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "remotion-skills",
+      "source": "Remotion Skills",
+      "category": "2d",
+      "use": "Remotion agent skills",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "pixijs",
+      "source": "pixijs/pixijs",
+      "category": "2d",
+      "use": "2D WebGL",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "animejs",
+      "source": "juliangarnier/anime",
+      "category": "2d",
+      "use": "animation",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "motion-react",
+      "source": "motiondivision/motion",
+      "category": "2d",
+      "use": "React motion",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "lottie-web",
+      "source": "airbnb/lottie-web",
+      "category": "2d",
+      "use": "Lottie playback",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "lottie-skill",
+      "source": "Lottie Skill",
+      "category": "2d",
+      "use": "Lottie agent skill",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "konva",
+      "source": "konvajs/konva",
+      "category": "2d",
+      "use": "canvas 2D",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "p5js",
+      "source": "processing/p5.js",
+      "category": "2d",
+      "use": "creative coding",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "manim",
+      "source": "ManimCommunity/manim",
+      "category": "2d",
+      "use": "diagram animation",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "hyperframes",
+      "source": "Hyperframes",
+      "category": "2d",
+      "use": "motion graphics",
+      "profile": "optional-unverified",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "opentoonz",
+      "source": "opentoonz/opentoonz",
+      "category": "cartoon",
+      "use": "2D animation",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "synfig",
+      "source": "synfig/synfig",
+      "category": "cartoon",
+      "use": "vector animation",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "pencil2d",
+      "source": "pencil2d/pencil",
+      "category": "cartoon",
+      "use": "hand-drawn 2D",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "ffmpeg",
+      "source": "FFmpeg/FFmpeg",
+      "category": "video",
+      "use": "encode/mix/QA",
+      "profile": "core",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "moviepy",
+      "source": "Zulko/moviepy",
+      "category": "video",
+      "use": "Python editing",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "natron",
+      "source": "NatronGitHub/Natron",
+      "category": "vfx",
+      "use": "compositing",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "shotcut",
+      "source": "mltframework/shotcut",
+      "category": "nle",
+      "use": "editing",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "kdenlive",
+      "source": "KDE/kdenlive",
+      "category": "nle",
+      "use": "editing",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "olive",
+      "source": "olive-editor/olive",
+      "category": "nle",
+      "use": "editing",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "demucs",
+      "source": "facebookresearch/demucs",
+      "category": "audio",
+      "use": "stem separation",
+      "profile": "optional-heavy",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "whisper-cpp",
+      "source": "ggml-org/whisper.cpp",
+      "category": "audio",
+      "use": "offline transcription",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "faster-whisper",
+      "source": "SYSTRAN/faster-whisper",
+      "category": "audio",
+      "use": "word timestamps",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "piper",
+      "source": "OHF-Voice/piper1-gpl",
+      "category": "audio",
+      "use": "offline TTS",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "tonejs",
+      "source": "Tonejs/Tone.js",
+      "category": "audio",
+      "use": "procedural Foley",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "librosa",
+      "source": "librosa/librosa",
+      "category": "audio",
+      "use": "beat/spectrum analysis",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "yt-dlp",
+      "source": "yt-dlp/yt-dlp",
+      "category": "intake",
+      "use": "own/licensed media intake only",
+      "profile": "optional",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    },
+    {
+      "id": "pillow",
+      "source": "python-pillow/Pillow",
+      "category": "image",
+      "use": "frames/captions/covers",
+      "profile": "core",
+      "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+    }
+  ],
+  "task_routing": {
+    "photorealistic_3d": [
+      "blender-mcp",
+      "babylonjs"
+    ],
+    "stylized_3d": [
+      "blender-mcp",
+      "godot",
+      "threejs"
+    ],
+    "motion_graphics": [
+      "remotion",
+      "pixijs",
+      "animejs"
+    ],
+    "kinetic_typography": [
+      "remotion",
+      "konva"
+    ],
+    "diagrams": [
+      "manim"
+    ],
+    "cartoon_2d": [
+      "opentoonz",
+      "synfig",
+      "pencil2d",
+      "pixijs"
+    ],
+    "vfx": [
+      "natron",
+      "ffmpeg"
+    ],
+    "biometric_tracking": [
+      "mediapipe",
+      "co-tracker"
+    ],
+    "stem_separation": [
+      "demucs"
+    ],
+    "offline_tts": [
+      "piper"
+    ],
+    "procedural_foley": [
+      "tonejs"
+    ],
+    "assembly": [
+      "ffmpeg",
+      "moviepy"
+    ]
+  }
+}
