@@ -1,4 +1,7 @@
-# OMEGA-PRIME Pure-Code Studio
+<p align="center"><img src="logo.png" alt="OMEGA logo" width="240"></p>
+
+# OMEGA-PRIME 
+  Pure-Code Studio
 
 Autonomous video intelligence, reverse-engineering, pure-code production and forensic QA — local-first, zero mandatory paid APIs, evidence-based, gated.
 
