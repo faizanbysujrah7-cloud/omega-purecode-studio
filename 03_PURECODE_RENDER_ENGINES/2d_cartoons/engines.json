@@ -1,0 +1,10 @@
+{
+  "folder": "2d_cartoons",
+  "engines": [
+    "OpenToonz",
+    "Synfig Studio",
+    "Pencil2D"
+  ],
+  "use": "2D hand-drawn/vector cartoon bridges. CLI/headless where supported; GUI tools UNVERIFIED until capability check.",
+  "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+}
