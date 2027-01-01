@@ -1,0 +1,16 @@
+{
+  "folder": "2d_motion_and_ui",
+  "engines": [
+    "Remotion",
+    "PixiJS",
+    "Anime.js",
+    "Motion",
+    "Lottie",
+    "Konva",
+    "p5.js",
+    "Manim",
+    "Hyperframes"
+  ],
+  "use": "Motion graphics, kinetic typography, diagrams, UI animation, captions.",
+  "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+}
