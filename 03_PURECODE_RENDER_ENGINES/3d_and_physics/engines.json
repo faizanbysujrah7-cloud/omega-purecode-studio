@@ -1,0 +1,13 @@
+{
+  "folder": "3d_and_physics",
+  "engines": [
+    "Blender MCP",
+    "Babylon.js",
+    "Three.js/R3F",
+    "Godot",
+    "Rapier Physics",
+    "Theatre.js"
+  ],
+  "use": "3D characters, worlds, physics, camera rigs. GPU preferred; headless CPU fallback via dispatcher.",
+  "status": "UNVERIFIED_UNTIL_CAPABILITY_CHECK"
+}
