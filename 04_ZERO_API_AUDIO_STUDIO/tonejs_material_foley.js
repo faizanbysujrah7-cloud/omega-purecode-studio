@@ -1,0 +1,6 @@
+// Procedural material Foley params; Tone.js optional at runtime.
+const MATERIALS={glass:{type:"sine",freq:3200,attackMs:2,decayMs:180},metal:{type:"square",freq:1800,attackMs:1,decayMs:240},wood:{type:"triangle",freq:420,attackMs:3,decayMs:120},fabric:{type:"noise",freq:900,attackMs:15,decayMs:160},ceramic:{type:"sine",freq:2400,attackMs:2,decayMs:200},paper:{type:"noise",freq:1400,attackMs:8,decayMs:110},plastic:{type:"triangle",freq:900,attackMs:2,decayMs:90},skin:{type:"sine",freq:300,attackMs:5,decayMs:80},water:{type:"noise",freq:700,attackMs:20,decayMs:300}};
+function foleyEvent(material,frameSyncMs,pan=0){const m=MATERIALS[material];if(!m)throw new Error("unknown material: "+material);return{material_type:material,frame_sync_ms:frameSyncMs,stereo_pan:pan,...m,intentional_silence:false};}
+async function play(event){let Tone;try{Tone=require("tone");}catch{console.log("UNVERIFIED: tone not installed; params only",event);return event;}const s=new Tone.Synth().toDestination();s.triggerAttackRelease(event.freq,event.decayMs/1000);return event;}
+if(require.main===module)console.log(JSON.stringify(foleyEvent(process.argv[2]||"wood",0),null,2));
+module.exports={MATERIALS,foleyEvent,play};
