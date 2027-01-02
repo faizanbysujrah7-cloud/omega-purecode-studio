@@ -1,5 +1,3 @@
-<p align="center"><img src="logo.png" alt="OMEGA logo" width="240"></p>
-
 # OMEGA-PRIME 
   Pure-Code Studio
 
