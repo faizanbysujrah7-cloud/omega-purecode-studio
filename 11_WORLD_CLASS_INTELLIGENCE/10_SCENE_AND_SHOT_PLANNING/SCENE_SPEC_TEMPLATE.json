@@ -1,0 +1,45 @@
+{
+  "scene_id": "SCENE_001",
+  "script_ref": "",
+  "character_ref": "",
+  "environment_ref": "",
+  "shot_id": "",
+  "start": 0,
+  "end": 0,
+  "visual_objective": "",
+  "camera": {},
+  "lighting": {},
+  "motion": {},
+  "audio_events": [
+    {
+      "event_id": "SFX_001",
+      "category": "footstep",
+      "start_time": 1.25,
+      "end_time": 1.55,
+      "visual_reference": "character_step",
+      "priority": "high",
+      "sync_required": true,
+      "asset_status": "pending"
+    }
+  ],
+  "continuity": [],
+  "prompt_fields": [
+    "subject",
+    "appearance",
+    "action",
+    "environment",
+    "composition",
+    "camera_position",
+    "camera_movement",
+    "lighting",
+    "color",
+    "motion",
+    "background",
+    "foreground",
+    "audio",
+    "continuity",
+    "negative_constraints",
+    "duration"
+  ],
+  "validation": []
+}
